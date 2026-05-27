@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>初代マリオ1-1に学ぶ、説明しないチュートリアル設計</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="deck" aria-live="polite">
+      <section class="slide cover is-active" data-title="初代マリオ1-1に学ぶ">
+        <div class="cover-media">
+          <img src="assets/opening.jpg" alt="動画から抽出した1-1解説の導入画面">
+        </div>
+        <div class="cover-copy">
+          <p class="eyebrow">VIDEO ANALYSIS / WEB SLIDES</p>
+          <h1>初代マリオ1-1に学ぶ<br>説明しないチュートリアル設計</h1>
+          <p class="lead">プレイヤーに「教えられた」と感じさせず、遊びながら自然に覚えさせるステージ構成を読む。</p>
+        </div>
+      </section>
+
+      <section class="slide split" data-title="1-1が完璧と言われる理由">
+        <div class="copy">
+          <p class="kicker">Main Message</p>
+          <h2>1-1は、最初の数十秒だけで<br>基本操作とルールを体験させる</h2>
+          <ul class="points">
+            <li>説明文ではなく、配置で誘導する</li>
+            <li>失敗を小さく起こし、意味を学ばせる</li>
+            <li>好奇心で触った結果が、次の理解につながる</li>
+          </ul>
+        </div>
+        <figure class="visual">
+          <img src="assets/opening.jpg" alt="プレイヤーを自然に動かし失敗させ気づかせる仕掛けという字幕">
+          <figcaption>動画の中心テーマ: 操作・失敗・気づきの設計</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide split reverse" data-title="右へ進ませる">
+        <div class="copy">
+          <p class="kicker">Step 1</p>
+          <h2>左側を狭くして、<br>自然に右へ向かわせる</h2>
+          <p class="big">スタート直後、マリオの左にはほとんど余白がない。だからプレイヤーは迷わず右へ進む。</p>
+          <div class="note">「右に進め」と文字で言わず、画面構成そのものが最初の指示になる。</div>
+        </div>
+        <figure class="visual">
+          <img src="assets/left-space.jpg" alt="マリオの左側にはほとんど余白がないことを示す画面">
+          <figcaption>画面の余白が、進行方向を教えている</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide split" data-title="最初の敵">
+        <div class="copy">
+          <p class="kicker">Step 2</p>
+          <h2>最初のクリボーは、<br>小さな失敗の先生</h2>
+          <ul class="points">
+            <li>ぶつかるとミスになる</li>
+            <li>ジャンプで避けられる</li>
+            <li>上から踏めば倒せる</li>
+          </ul>
+          <p class="sub">最初の敵は理不尽な壁ではなく、基本ルールを覚えるための最小課題として置かれている。</p>
+        </div>
+        <figure class="visual">
+          <img src="assets/first-goomba.jpg" alt="最初のクリボーとプレイヤーが接近する場面">
+          <figcaption>敵のルールを、体験で覚える</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide split reverse" data-title="？ブロック">
+        <div class="copy">
+          <p class="kicker">Step 3</p>
+          <h2>？ブロックは、<br>好奇心で触らせる装置</h2>
+          <p class="big">「叩いてみたい」と思わせる形で置かれ、試した瞬間にコインやアイテムの役割がわかる。</p>
+          <div class="mini-grid">
+            <div><strong>見える</strong><span>目立つ記号</span></div>
+            <div><strong>届く</strong><span>低い位置</span></div>
+            <div><strong>返る</strong><span>すぐ報酬</span></div>
+          </div>
+        </div>
+        <figure class="visual">
+          <img src="assets/question-blocks.jpg" alt="複数の？ブロックが並ぶ1-1の場面">
+          <figcaption>好奇心を使って操作を覚えさせる</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide split" data-title="キノコの導線">
+        <div class="copy">
+          <p class="kicker">Step 4</p>
+          <h2>キノコは避けても、<br>戻ってくるように設計されている</h2>
+          <p class="big">出現したキノコは地面を横に移動し、ブロックや土管に当たってプレイヤー側へ返ってくる。</p>
+          <div class="note accent">「自分で発見した」感覚が残るから、説明より強く記憶に残る。</div>
+        </div>
+        <figure class="visual">
+          <img src="assets/mushroom-return.jpg" alt="キノコがプレイヤーの近くへ戻ってくる場面">
+          <figcaption>報酬を取りやすくする、見えない補助線</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide split reverse" data-title="土管と高さ">
+        <div class="copy">
+          <p class="kicker">Step 5</p>
+          <h2>土管が、<br>次のジャンプ練習になる</h2>
+          <ul class="points">
+            <li>少し高い障害物を越える</li>
+            <li>助走とジャンプの感覚をつかむ</li>
+            <li>直後の穴に向けて準備が整う</li>
+          </ul>
+        </div>
+        <figure class="visual">
+          <img src="assets/pipe.jpg" alt="マリオが高い土管の前に立つ場面">
+          <figcaption>障害物が、次の操作を練習させる</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide split" data-title="穴で操作を確定させる">
+        <div class="copy">
+          <p class="kicker">Step 6</p>
+          <h2>穴は、ジャンプ操作を<br>本当に身につけたか試す場</h2>
+          <p class="big">敵、ブロック、土管で覚えた操作が、次の地形で自然に使われる。</p>
+          <div class="note">難易度を急に上げず、直前に必要な練習を済ませてから出している。</div>
+        </div>
+        <figure class="visual">
+          <img src="assets/gap.jpg" alt="地面が途切れていて下が空いている場面">
+          <figcaption>段階的に「必要な操作」を増やしていく</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide split reverse" data-title="説明を押しつけない">
+        <div class="copy">
+          <p class="kicker">Design Principle</p>
+          <h2>1-1は、文字で説明しない</h2>
+          <p class="big">長い説明ムービーやチュートリアル文章ではなく、ステージの順番と配置で理解させる。</p>
+          <ul class="points compact">
+            <li>見れば進む方向がわかる</li>
+            <li>触ればルールがわかる</li>
+            <li>失敗すれば意味がわかる</li>
+          </ul>
+        </div>
+        <figure class="visual">
+          <img src="assets/no-text.jpg" alt="1-1は文字で説明しないという字幕が入った画面">
+          <figcaption>言葉より先に、体験で伝える</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide principles" data-title="設計原則">
+        <p class="kicker">Takeaways</p>
+        <h2>ゲーム導入で使える4つの設計原則</h2>
+        <div class="principle-grid">
+          <article>
+            <span>01</span>
+            <h3>進行方向を画面で示す</h3>
+            <p>余白、カメラ、障害物の位置でプレイヤーの視線と移動を導く。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>小さな失敗で教える</h3>
+            <p>最初の失敗は重くしすぎず、次に何をすべきかが見える形にする。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>報酬を触りやすくする</h3>
+            <p>発見したアイテムを自然に取れる導線にして、学習を成功体験に変える。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>順番で難しさを作る</h3>
+            <p>敵、ブロック、土管、穴の順に、使う操作を少しずつ増やす。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="slide summary" data-title="まとめ">
+        <div class="summary-copy">
+          <p class="kicker">Conclusion</p>
+          <h2>1-1のすごさは、<br>プレイヤーに気づかせる順番にある</h2>
+          <p>初代マリオの1-1は、最初のステージでありながら、ゲーム全体の遊び方を無言で伝える設計になっている。</p>
+          <button class="restart" type="button" data-restart>最初のスライドへ戻る</button>
+        </div>
+        <figure class="summary-visual">
+          <img src="assets/summary-list.jpg" alt="1-1の設計ポイントを列挙した動画フレーム">
+        </figure>
+      </section>
+    </main>
+
+    <nav class="controls" aria-label="スライド操作">
+      <button class="icon-button" type="button" data-prev aria-label="前のスライド">‹</button>
+      <div class="counter"><span data-current>1</span>/<span data-total>11</span></div>
+      <button class="icon-button" type="button" data-next aria-label="次のスライド">›</button>
+      <button class="icon-button" type="button" data-fullscreen aria-label="全画面表示">⛶</button>
+    </nav>
+    <div class="progress" aria-hidden="true"><span data-progress></span></div>
+    <script src="app.js"></script>
+  </body>
+</html>
